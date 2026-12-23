@@ -8,7 +8,7 @@
   "backends": [
     {
       "name": "RN POS",
-      "url": "https://conestonepos-qr082026-production.up.railway.app",
+      "url": "https://conestone-posv3-production.up.railway.app",
       "enabled": true
     },
     {

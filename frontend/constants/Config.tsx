@@ -22,7 +22,7 @@ export const API_URL = (
   process.env.EXPO_PUBLIC_API_URL ||
   (__DEV__
     ? `http://${localIP}:3100`
-    : "https://conestonepos-qr082026-production.up.railway.app")
+    : "https://conestone-posv3-production.up.railway.app")
 ).replace(/\/+$/, "");
 
 if (__DEV__) {

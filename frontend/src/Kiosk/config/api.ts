@@ -1,7 +1,7 @@
 export const BASE_URL = (
   process.env.EXPO_PUBLIC_KIOSK_API_URL ||
   process.env.EXPO_PUBLIC_API_URL ||
-  "https://conestonepos-qr082026-production.up.railway.app"
+  "https://conestone-posv3-production.up.railway.app"
 ).replace(/\/+$/, "");
 export const API_URL = BASE_URL;
 export const API = `${BASE_URL}/api`;

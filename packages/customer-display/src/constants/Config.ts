@@ -29,7 +29,7 @@ function resolveCustomerDisplayApiUrl(): string {
   const explicit = String((globalThis as any).process?.env?.EXPO_PUBLIC_API_URL || '').trim();
   if (explicit) return explicit;
   if (isDev) return `http://${getLocalBackendIP()}:3100`;
-  return 'https://conestonepos-qr082026-production.up.railway.app';
+  return 'https://conestone-posv3-production.up.railway.app';
 }
 
 export let API_URL: string = resolveCustomerDisplayApiUrl();

@@ -47,7 +47,7 @@ async function sendWelcomeEmail({
     const { transporter, from } = createMailTransporter();
     const customerPortalUrl = (
       process.env.CUSTOMER_PORTAL_URL ||
-      "https://conestonepos-qr082026-production.up.railway.app"
+      "https://conestone-posv3-production.up.railway.app"
     ).replace(/\/+$/, "");
 
     // Plain text fallback version for email deliverability

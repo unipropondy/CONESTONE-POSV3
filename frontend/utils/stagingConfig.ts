@@ -1,4 +1,5 @@
 const FORBIDDEN_PROD_HOSTS = [
+  "conestone-posv3-production.up.railway.app",
   "conestonepos-qr082026-production.up.railway.app",
   "pos-v-30-production.up.railway.app",
   "online-qr-production.up.railway.app",

@@ -101,7 +101,7 @@ const defaultConfig: BridgeConfig = {
   backends: [
     {
       name: 'RN POS',
-      url: 'https://conestonepos-qr082026-production.up.railway.app',
+      url: 'https://conestone-posv3-production.up.railway.app',
       enabled: true
     }
   ]
@@ -112,7 +112,7 @@ function assertSafeStagingBridgeConfig(cfg: BridgeConfig): BridgeConfig {
   if (appEnv !== 'staging') {
     return cfg;
   }
-  const prodHostPattern = /(conestonepos-qr082026-production|pos-v-30-production|pos-v-20-production|online-qr-production|kiosk-app-production)\.up\.railway\.app/i;
+  const prodHostPattern = /(conestone-posv3-production|conestonepos-qr082026-production|pos-v-30-production|pos-v-20-production|online-qr-production|kiosk-app-production)\.up\.railway\.app/i;
   for (const b of cfg.backends || []) {
     if (b?.enabled && prodHostPattern.test(String(b.url || ''))) {
       throw new Error(`FATAL [StagingGuard]: PrintBridge backend "${b.url}" targets production Railway host in staging.`);
@@ -133,7 +133,7 @@ function loadConfig(): BridgeConfig {
 
     // Backward compatibility conversion
     if (!parsed.backends || !Array.isArray(parsed.backends)) {
-      const url = parsed.apiUrl || parsed.backendUrl || 'https://conestonepos-qr082026-production.up.railway.app';
+      const url = parsed.apiUrl || parsed.backendUrl || 'https://conestone-posv3-production.up.railway.app';
       parsed.backends = [{ name: 'Default', url, enabled: true }];
       logger.info(`Conversions: Mapped legacy URL configuration into multi-backends.`);
     }
