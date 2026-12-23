@@ -8,7 +8,7 @@ node_modules/
 # =========================
 .expo/
 .expo-shared/
-frontend/dist/
+!frontend/dist/
 !backend/dist/
 web-build/
 expo-env.d.ts
